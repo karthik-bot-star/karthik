@@ -5,7 +5,9 @@ const home = () => {
 <>
 <div>
     <H1>hii</H1>
+
 </div>
+
 </>
   )
 }
